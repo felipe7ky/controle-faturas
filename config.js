@@ -1,6 +1,4 @@
-// Opcional: cole aqui seu Google OAuth Client ID (Tipo: Aplicativo da Web)
-// para deixar o login com Google Drive pré-configurado no PC e na nuvem.
-// Exemplo: "1234567890-abcdefg.apps.googleusercontent.com"
+// Google OAuth Client ID (Tipo: Aplicativo da Web — público por design, travado às origens autorizadas e à sua conta Google)
 window.__APP_CONFIG__ = {
-  googleClientId: ""
+  googleClientId: "1006975499148-btnbme3ok5s7bepfrgrrdbkcr0n5b5rt.apps.googleusercontent.com"
 };
