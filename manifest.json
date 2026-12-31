@@ -1,0 +1,18 @@
+{
+  "name": "Controle de Faturas — Nubank & Inter",
+  "short_name": "Faturas",
+  "description": "Gestão pessoal de faturas Nubank e Inter, rateios, despesas fixas e saldo mensal.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#820ad1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
