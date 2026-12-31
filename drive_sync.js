@@ -16,14 +16,17 @@ const DriveSync = (() => {
   let gisLoaded = false;
 
   function loadConfig() {
+    const pre = (window.__APP_CONFIG__ && window.__APP_CONFIG__.googleClientId) || "";
     try {
       const raw = localStorage.getItem(CFG_KEY);
-      if (raw) return JSON.parse(raw);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (!parsed.clientId && pre) parsed.clientId = pre;
+        return parsed;
+      }
     } catch {
       // ignore
     }
-    // Optional preconfigured client ID (if user saves it in config.js)
-    const pre = (window.__APP_CONFIG__ && window.__APP_CONFIG__.googleClientId) || "";
     return { clientId: pre, fileId: null, userEmail: "" };
   }
 
